@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dunia Ben - Mini Games</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f0f4f8;
+      margin: 0;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .nav {
+      margin-bottom: 30px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .nav a {
+      text-decoration: none;
+      background: #ffffff;
+      color: #2c3e50;
+      padding: 10px 18px;
+      border-radius: 20px;
+      font-weight: bold;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    }
+    .nav a.aktif {
+      background: #e74c3c;
+      color: white;
+    }
+    .kotak-game {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      max-width: 560px;
+      width: 100%;
+      text-align: center;
+      box-sizing: border-box;
+    }
+    h1 { color: #2c3e50; font-size: 24px; margin-top: 0; margin-bottom: 8px; }
+    p { color: #555; margin-top: 0; margin-bottom: 20px; font-size: 15px; }
+    .bingkai-iframe {
+      position: relative;
+      width: 100%;
+      padding-bottom: 82.8%; /* Rasio layar Scratch 485x402 */
+      height: 0;
+      overflow: hidden;
+      border-radius: 12px;
+      border: 2px solid #e0e6ed;
+    }
+    .bingkai-iframe iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="nav">
+    <a href="index.html">🎲 Fakta & Tanya</a>
+    <a href="diary.html">📖 Diary Ben</a>
+    <a href="games.html" class="aktif">🎮 Games</a>
+    <a href="pathogenic.html">🦠 Pathogenic</a>
+  </div>
+
+  <div class="kotak-game">
+    <h1>🎮 Geometry Dash Buatan Ben</h1>
+    <p>Klik ikon <b>Bendera Hijau</b> untuk mulai, lalu tekan tombol <b>Spasi (Space)</b> untuk melompat!</p>
+    
+    <div class="bingkai-iframe">
+      <!-- GANTI ANGKA 123456789 DI BAWAH DENGAN ID PROYEK SCRATCH BEN -->
+      <iframe src="https://scratch.mit.edu/projects/1448419092/embed" allowtransparency="true" allowfullscreen></iframe>
+    </div>
+  </div>
+
+</body>
+</html>
